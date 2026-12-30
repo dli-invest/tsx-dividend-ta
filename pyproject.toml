@@ -20,7 +20,7 @@ dependencies = [
     "numpy==2.2.6",
     "pandas-ta-classic==0.8.32",
     "yfinance==1.8.0",
-    "pyarrow==25.0.1",
+    "pyarrow==26.0.1",
 ]
 
 [project.optional-dependencies]
